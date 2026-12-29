@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lucknow Public School | Sector D</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7ff;
+            color: #24304a;
+        }
+
+        header {
+            background: #263c75;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #172957;
+            padding: 17px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #bcd5ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+            background: linear-gradient(135deg, #dce8ff, #f4eaff);
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            color: #263c75;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #00000010;
+            margin-bottom: 30px;
+        }
+
+        .card h2 {
+            color: #263c75;
+            margin-bottom: 20px;
+        }
+
+        .card p {
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+
+        .map {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #263c75;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #4968ad;
+        }
+
+        footer {
+            background: #172957;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .map {
+                height: 300px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Lucknow Public School</h1>
+        <p>Sector D | Lucknow</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#location">Location</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Our School!</h2>
+
+        <p>
+            Discover the location of Lucknow Public School,
+            Sector D, LDA Colony, Lucknow.
+        </p>
+    </section>
+
+    <div class="container">
+
+        <section class="card" id="about">
+
+            <h2>About Our Location</h2>
+
+            <p>
+                Welcome to the location webpage of
+                Lucknow Public School, Sector D.
+            </p>
+
+            <p>
+                The school is located in LDA Colony,
+                Kanpur Road, Lucknow, Uttar Pradesh.
+            </p>
+
+            <p>
+                This website is a student-created project
+                designed to help visitors find the school.
+            </p>
+
+        </section>
+
+        <section class="card" id="location">
+
+            <h2>📍 Find Our School</h2>
+
+            <p>
+                <strong>School:</strong>
+                Lucknow Public School
+            </p>
+
+            <p>
+                <strong>Address:</strong>
+                Sector D, LDA Colony, Kanpur Road,
+                Lucknow, Uttar Pradesh – 226012
+            </p>
+
+            <iframe
+                class="map"
+                src="https://maps.google.com/maps?q=Lucknow%20Public%20School%20Sector%20D%20LDA%20Colony%20Lucknow&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <a
+                class="button"
+                href="https://www.google.com/maps/search/?api=1&query=Lucknow+Public+School+Sector+D+LDA+Colony+Lucknow"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Get Directions →
+
+            </a>
+
+        </section>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Lucknow Public School Location Project</p>
+
+        <p>Created as a Student Website Project</p>
+
+    </footer>
+
+</body>
+</html>
